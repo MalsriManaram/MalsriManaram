@@ -34,7 +34,7 @@
   <g transform="translate(24, 76)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Contributions (1Y)</text>
-    <text x="14" y="49" class="metric-value">49</text>
+    <text x="14" y="49" class="metric-value">52</text>
   </g>
   <g transform="translate(226, 76)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
