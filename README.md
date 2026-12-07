@@ -1,32 +1,32 @@
 <!-- Hero Banner -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=210&section=header&text=Malsri%20Manaram&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20AI-Powered%20Applications&descAlignY=58&descSize=17&animation=fadeIn"
-    alt="Malsri Manaram Banner"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=200&section=header&text=Malsri%20Manaram&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=60&descSize=19&animation=fadeIn"
+    alt="Malsri Manaram — Full Stack Developer"
     width="100%"
   />
 </p>
 
 <!-- Animated Typing Tagline -->
 <p align="center">
-  <a href="https://github.com/MalsriManaram">
+  <a href="https://malsrimanaram.vercel.app/" target="_blank" rel="noreferrer">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Developer+%7C+MERN+Stack+Builder;Exploring+AI-Powered+Web+Applications;Currently+Learning+Flutter%2C+Spring+Boot+%26+AWS;Debugging+90%25+of+the+time+%E2%80%94+shipping+with+a+smile"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%7C+Software+Engineer;Building+Scalable+Web+%26+Cross-Platform+Mobile+Apps;Integrating+AI%2C+LLMs+%26+RAG+into+Real-World+Products;From+Concept+to+Cloud+Deployment"
       alt="Typing SVG"
     />
   </a>
 </p>
 
-<!-- Social & Profile Views -->
+<!-- Portfolio & Connect -->
 <p align="center">
+  <a href="https://malsrimanaram.vercel.app/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  </a>
   <a href="https://lk.linkedin.com/in/malsri-manaram-871628245" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:malsrimanaram7878@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://medium.com/malsrimanaram" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
   </a>
   <a href="https://www.kaggle.com/malsrimanaram" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
@@ -34,11 +34,8 @@
   <a href="https://www.hackerrank.com/@malsrimanaram781" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
   </a>
-  <a href="https://www.instagram.com/_malsri_manaram_/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://fb.com/malsrimanaram" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  <a href="https://medium.com/malsrimanaram" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
   </a>
 </p>
 
@@ -50,79 +47,95 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Malsri Manaram** — a Full-Stack Developer focused on building scalable **MERN stack** applications and integrating practical **AI** capabilities into modern web software.
+> Hi, I'm **Malsri Manaram** — a **Full Stack Developer** and Software Engineer based in Sri Lanka. I specialize in full-stack web development, cross-platform mobile applications, modern UI/UX design, and AI-powered solutions, building reliable digital products from concept to cloud deployment.
 
-- 🔭 **Currently working on:** [ChatZ Chatbot](https://github.com/MalsriManaram/ChatZ-Fontend) & **StayLux** (AI-driven hotel booking platform)
-- 🌱 **Currently learning:** **Flutter**, **Spring Boot**, and **Cloud Computing (AWS)**
-- 🤝 **Open to collaborate on:** Open-source AI projects, MERN stack web apps, and Flutter mobile apps
-- 💬 **Ask me about:** React, TypeScript, Node.js, Express, MongoDB, and AI integrations
-- 📫 **Reach me at:** [malsrimanaram7878@gmail.com](mailto:malsrimanaram7878@gmail.com)
-- ⚡ **Fun fact:** *"I debug 90% of the time and code the other 10%… and I still think I'm funny."* 😆
+- 💼 **Junior Software Engineer** at **Code Craft Apps (Pvt) Ltd** — building full-stack LMS and AI Prompt applications
+- 🧪 Previously **Intern Software Engineer** at **eSupport Technologies (Pvt) Ltd** — worked on LMS platforms and E-Channeling systems
+- 🎓 **ICT Graduate** — General Sir John Kotelawala Defence University (KDU)
+- 📱 Published **5 Android apps** on Google Play with **300,000+ downloads**
+- 🌐 Explore more of my work & resume at [**malsrimanaram.vercel.app**](https://malsrimanaram.vercel.app/)
 
 ```ts
+/**
+ * Malsri Manaram — Full Stack Developer
+ * Designing scalable web apps, mobile experiences & AI-powered tools.
+ */
 const malsri = {
-  role: "Full-Stack Developer",
-  coreStack: ["MongoDB", "Express", "React", "Node.js", "TypeScript"],
-  exploring: ["AI Integrations", "Flutter", "Spring Boot", "AWS"],
-  motto: "Solve problems, ship clean code, debug with a smile."
+  role: "Full Stack Developer",
+  location: "Sri Lanka",
+  specialties: [
+    "Full-Stack Web Development",
+    "AI Integration (LLMs, RAG & LangChain)",
+    "Cross-Platform Mobile Apps",
+    "Cloud Deployment & CI/CD",
+    "Modern UI/UX Design",
+  ],
+  portfolio: "https://malsrimanaram.vercel.app/",
+  contact: "malsrimanaram7878@gmail.com",
 };
 ```
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🏨 StayLux — AI Hotel Booking</h3>
-      <p>An AI-powered hotel booking platform built with the MERN stack, TypeScript, and Vite for fast, modern search and reservations.</p>
+      <p>AI-driven luxury hotel discovery and booking platform featuring natural language search, RAG-powered LLM recommendations, and MongoDB Vector Search.</p>
       <p>
-        <a href="https://github.com/MalsriManaram/hotel-booking-site-front-end">Frontend Repo</a> ·
-        <a href="https://github.com/MalsriManaram/hotel-booking-site-back-end">Backend Repo</a>
+        <a href="https://staylux-hotel-booking-system-malsri.netlify.app/" target="_blank" rel="noreferrer">Live Demo</a> ·
+        <a href="https://malsrimanaram.vercel.app/projects/6a428c5238377322cdfd484b" target="_blank" rel="noreferrer">Case Study</a>
       </p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+        <img src="https://img.shields.io/badge/MongoDB_Vector-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Vector Search" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 ChatZ Chatbot</h3>
-      <p>An interactive AI-powered chatbot frontend designed for smooth, real-time conversational experiences.</p>
+      <h3>🤖 ChatZ — AI LMS Chatbot</h3>
+      <p>Microservices AI assistant for Learning Management Systems combining RAG-powered LLMs with real-time facial emotion recognition (MobileNetV2) for personalized learning support.</p>
       <p>
-        <a href="https://github.com/MalsriManaram/ChatZ-Fontend">View Repository</a>
+        <a href="https://chat-z-frontend-vercel.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a> ·
+        <a href="https://malsrimanaram.vercel.app/projects/6a4291cc818bd5a6e83ac832" target="_blank" rel="noreferrer">Case Study</a>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/AI-Powered-0ea5e9?style=flat-square" alt="AI Powered" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📝 Blog REST API</h3>
-      <p>A structured RESTful backend API for publishing and managing blog posts, built with Node.js and Express.</p>
+      <h3>💼 Job Jet — Career Platform</h3>
+      <p>Full-stack job search and career management platform connecting employers and job seekers with category filtering, profile management, and custom CV generation.</p>
       <p>
-        <a href="https://github.com/MalsriManaram/blog-rest-api">View Repository</a>
+        <a href="https://jobjet.kesug.com/" target="_blank" rel="noreferrer">Live Demo</a> ·
+        <a href="https://malsrimanaram.vercel.app/projects/6a42864db41ea7c05c12c1ec" target="_blank" rel="noreferrer">Case Study</a>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/REST_API-0284c7?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🍽️ MenuMaster</h3>
-      <p>A desktop restaurant management system for handling menus, orders, and operations efficiently.</p>
+      <h3>📱 Google Play Apps (300K+ Downloads)</h3>
+      <p>Published 5 Android personalization apps including <strong>Anime Wallpaper HD</strong> (300K+ downloads), featuring offline media catalogs, audio streaming, and custom UI/UX.</p>
       <p>
-        <a href="https://github.com/MalsriManaram/MenuMaster">View Repository</a>
+        <a href="https://play.google.com/store/apps/details?id=anime.wallpaper.hdapps&hl=en" target="_blank" rel="noreferrer">Google Play</a> ·
+        <a href="https://malsrimanaram.vercel.app/#projects" target="_blank" rel="noreferrer">All Apps</a>
       </p>
       <p>
-        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+        <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" />
+        <img src="https://img.shields.io/badge/UI%2FUX-0ea5e9?style=flat-square" alt="UI/UX" />
       </p>
     </td>
   </tr>
@@ -134,12 +147,12 @@ const malsri = {
 
 <table>
   <tr>
-    <td align="center" width="22%"><strong>Frontend</strong></td>
+    <td align="center" width="22%"><strong>Frontend & UI</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,redux,tailwind,bootstrap,html,css&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,js,redux,tailwind,bootstrap,html,css&theme=light" />
-        <img src="https://skillicons.dev/icons?i=react,ts,js,redux,tailwind,bootstrap,html,css" alt="Frontend Skills" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,vite,tailwind,bootstrap,html,css&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,vite,tailwind,bootstrap,html,css&theme=light" />
+        <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,vite,tailwind,bootstrap,html,css" alt="Frontend Skills" />
       </picture>
     </td>
   </tr>
@@ -147,59 +160,42 @@ const malsri = {
     <td align="center"><strong>Backend & Databases</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,spring,java,php,laravel,cs,mongodb,mysql,firebase&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,spring,java,php,laravel,cs,mongodb,mysql,firebase&theme=light" />
-        <img src="https://skillicons.dev/icons?i=nodejs,express,spring,java,php,laravel,cs,mongodb,mysql,firebase" alt="Backend and Database Skills" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,py,php,laravel,mongodb,mysql,firebase,supabase&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,py,php,laravel,mongodb,mysql,firebase,supabase&theme=light" />
+        <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,py,php,laravel,mongodb,mysql,firebase,supabase" alt="Backend and Database Skills" />
       </picture>
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>AI / ML & Data</strong></td>
+    <td align="center"><strong>AI, Cloud & Tools</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow&theme=light" />
-        <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow" alt="AI and ML Skills" />
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Cloud, DevOps & IoT</strong></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,git,postman,arduino&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,docker,git,postman,arduino&theme=light" />
-        <img src="https://skillicons.dev/icons?i=aws,docker,git,postman,arduino" alt="Cloud, DevOps and IoT Skills" />
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Mobile & Design</strong></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,figma,xd,ps&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,figma,xd,ps&theme=light" />
-        <img src="https://skillicons.dev/icons?i=flutter,figma,xd,ps" alt="Mobile and Design Skills" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow,aws,docker,vercel,netlify,git,github,postman,figma,wordpress&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow,aws,docker,vercel,netlify,git,github,postman,figma,wordpress&theme=light" />
+        <img src="https://skillicons.dev/icons?i=tensorflow,aws,docker,vercel,netlify,git,github,postman,figma,wordpress" alt="AI, Cloud and Tools" />
       </picture>
     </td>
   </tr>
 </table>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white" alt="Clerk" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Overview
 
-<!-- Self-Hosted Dynamic Dashboard (generated by GitHub Actions — never hits third-party rate limits) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-card-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile-card-light.svg" />
-    <img src="./assets/profile-card-dark.svg" alt="Malsri Manaram Live GitHub Dashboard" width="95%" />
+    <img src="./assets/profile-card-dark.svg" alt="Malsri Manaram GitHub Overview" width="95%" />
   </picture>
 </p>
 
@@ -210,48 +206,6 @@ const malsri = {
     <img src="https://streak-stats.demolab.com/?user=MalsriManaram&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak" />
   </picture>
 </p>
-
-<p align="center">
-  <picture>
-    <source srcset="https://github-readme-activity-graph.vercel.app/graph?username=MalsriManaram&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" media="(prefers-color-scheme: dark)" />
-    <source srcset="https://github-readme-activity-graph.vercel.app/graph?username=MalsriManaram&theme=github-compact&hide_border=true&area=true" media="(prefers-color-scheme: light)" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MalsriManaram&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="95%" />
-  </picture>
-</p>
-
----
-
-## ⚡ Recently Active Repositories
-
-<!-- RECENT_REPOS:START -->
-| Repository | Description | Language | Stars | Last Push |
-| :--- | :--- | :---: | :---: | :---: |
-| [**hotel-booking-site-back-end**](https://github.com/MalsriManaram/hotel-booking-site-back-end) | Backend of the AI driven hotel booking site | `TypeScript` | ⭐ 0 | Dec 7, 2026 |
-| [**hotel-booking-site-front-end**](https://github.com/MalsriManaram/hotel-booking-site-front-end) | AI Driven Hotel Booking System Using MEAN Stack : An advanced AI-powered hotel booking… | `JavaScript` | ⭐ 0 | Dec 7, 2026 |
-| [**MenuMaster**](https://github.com/MalsriManaram/MenuMaster) | this is a resturent mangegment system | `C#` | ⭐ 0 | Nov 26, 2026 |
-| [**JOBJET**](https://github.com/MalsriManaram/JOBJET) | _No description provided_ | `PHP` | ⭐ 0 | Nov 26, 2026 |
-| [**React-Project-D-ICT-22-0013**](https://github.com/MalsriManaram/React-Project-D-ICT-22-0013) | Practical Session: Initialize a React Project | `JavaScript` | ⭐ 0 | Oct 13, 2025 |
-<!-- RECENT_REPOS:END -->
-
----
-
-## 🔥 Recent GitHub Activity
-
-<!-- RECENT_ACTIVITY:START -->
-- 🔨 Pushed to `main` in [**MalsriManaram/hotel-booking-site-back-end**](https://github.com/MalsriManaram/hotel-booking-site-back-end) _(Dec 6, 2026)_
-- 🔨 Pushed to `main` in [**MalsriManaram/hotel-booking-site-front-end**](https://github.com/MalsriManaram/hotel-booking-site-front-end) _(Dec 6, 2026)_
-- 🔨 Pushed **6 updates** to `main` in [**MalsriManaram/hotel-booking-site-front-end**](https://github.com/MalsriManaram/hotel-booking-site-front-end) _(Dec 5, 2026)_
-- 🔨 Pushed to `main` in [**MalsriManaram/MenuMaster**](https://github.com/MalsriManaram/MenuMaster) _(Nov 26, 2026)_
-- 🔨 Pushed to `main` in [**MalsriManaram/JOBJET**](https://github.com/MalsriManaram/JOBJET) _(Nov 26, 2026)_
-<!-- RECENT_ACTIVITY:END -->
-
----
-
-## ✍️ Latest Medium Articles
-
-<!-- MEDIUM_POSTS:START -->
-_No published Medium articles synced yet — follow my writing on [Medium](https://medium.com/malsrimanaram)!_
-<!-- MEDIUM_POSTS:END -->
 
 ---
 
@@ -265,25 +219,10 @@ _No published Medium articles synced yet — follow my writing on [Medium](https
   </picture>
 </p>
 
----
-
-## 💡 Quote of the Day
-
-<!-- DAILY_QUOTE:START -->
-> *"Programs must be written for people to read, and only incidentally for machines to execute."*  
-> — **Harold Abelson**
-<!-- DAILY_QUOTE:END -->
-
-<p align="center">
-<!-- LAST_UPDATED:START -->
-<sub>⚡ Automatically synced by GitHub Actions on <strong>Dec 7, 2026</strong> (UTC)</sub>
-<!-- LAST_UPDATED:END -->
-</p>
-
 <!-- Footer Banner -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=110&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=100&section=footer"
     alt="Footer Wave"
     width="100%"
   />
