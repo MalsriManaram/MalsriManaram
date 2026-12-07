@@ -1,4 +1,4 @@
-<svg width="840" height="240" viewBox="0 0 840 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Malsri Manaram Live GitHub Dashboard">
+<svg width="840" height="240" viewBox="0 0 840 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Malsri Manaram GitHub Overview">
   <defs>
     <clipPath id="langBarClip">
       <rect x="0" y="0" width="352" height="10" rx="5" />
@@ -22,19 +22,19 @@
   <circle cx="30" cy="30" r="5" fill="#ff5f56" />
   <circle cx="48" cy="30" r="5" fill="#ffbd2e" />
   <circle cx="66" cy="30" r="5" fill="#27c93f" />
-  <text x="86" y="35" class="title">Malsri Manaram · Live GitHub Overview</text>
-  <text x="86" y="54" class="subtitle">@MalsriManaram · Member since 2024 · Self-hosted via GitHub Actions</text>
+  <text x="86" y="35" class="title">Malsri Manaram</text>
+  <text x="86" y="54" class="subtitle">Full Stack Developer · @MalsriManaram</text>
 
-  <!-- Updated Pill -->
-  <rect x="688" y="18" width="128" height="24" rx="12" fill="#1f2937" />
-  <text x="752" y="34" text-anchor="middle" class="badge-text">SYNC 2026-12-07</text>
+  <!-- Role Pill -->
+  <rect x="656" y="18" width="160" height="24" rx="12" fill="#1f2937" />
+  <text x="736" y="34" text-anchor="middle" class="badge-text">FULL STACK DEV</text>
 
   <!-- Left Column: Metric Tiles -->
   
   <g transform="translate(24, 76)">
     <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Contributions (1Y)</text>
-    <text x="14" y="49" class="metric-value">47</text>
+    <text x="14" y="49" class="metric-value">49</text>
   </g>
   <g transform="translate(226, 76)">
     <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -55,7 +55,7 @@
   <!-- Right Column: Language Distribution -->
   <g transform="translate(432, 76)">
     <rect width="384" height="140" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
-    <text x="16" y="26" class="section-title">Top Languages (by code size)</text>
+    <text x="16" y="26" class="section-title">Top Languages</text>
     <g transform="translate(16, 38)">
       <rect x="0" y="0" width="352" height="10" rx="5" fill="#21262d" />
       <g clip-path="url(#langBarClip)">
