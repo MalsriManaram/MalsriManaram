@@ -1,234 +1,290 @@
-<p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 150px></p>
-<h1 align="center">Hi 👋, I'm Malsri Manaram</h1>
-<h3 align="center"> 🤖 “Full-Stack Developer exploring AI-powered applications” <br/> 🚀 “Full-Stack Developer | MERN Stack Builder | Problem Solver”<br/> 🌱 “Passionate about building scalable apps with AI”</h3>
+<!-- Hero Banner -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=210&section=header&text=Malsri%20Manaram&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20AI-Powered%20Applications&descAlignY=58&descSize=17&animation=fadeIn"
+    alt="Malsri Manaram Banner"
+    width="100%"
+  />
+</p>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=malsrimanaram&label=Profile%20views&color=0e75b6&style=flat" alt="malsrimanaram" /> </p>
-
-<!-- <p align="center">
-  <picture> 
-    <source
-      srcset="https://github-profile-trophy.vercel.app/?username=malsrimanaram&theme=radical&margin-w=20"
-      media="(prefers-color-scheme: dark)"
-    />
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <a href="https://github.com/MalsriManaram">
     <img
-      src="https://github-profile-trophy.vercel.app/?username=malsrimanaram&theme=radical&no-bg=true&"
-      alt="malsrimanaram"
-    />&nbsp;&nbsp;
-  </picture>
-</p> -->
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Developer+%7C+MERN+Stack+Builder;Exploring+AI-Powered+Web+Applications;Currently+Learning+Flutter%2C+Spring+Boot+%26+AWS;Debugging+90%25+of+the+time+%E2%80%94+shipping+with+a+smile"
+      alt="Typing SVG"
+    />
+  </a>
+</p>
 
-## 🔭 About Me
+<!-- Social & Profile Views -->
+<p align="center">
+  <a href="https://lk.linkedin.com/in/malsri-manaram-871628245" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:malsrimanaram7878@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://medium.com/malsrimanaram" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+  </a>
+  <a href="https://www.kaggle.com/malsrimanaram" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  </a>
+  <a href="https://www.hackerrank.com/@malsrimanaram781" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+  </a>
+  <a href="https://www.instagram.com/_malsri_manaram_/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://fb.com/malsrimanaram" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=malsrimanaram&label=Profile%20Views&color=0284c7&style=flat-square" alt="Profile Views" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+Hi, I'm **Malsri Manaram** — a Full-Stack Developer focused on building scalable **MERN stack** applications and integrating practical **AI** capabilities into modern web software.
+
+- 🔭 **Currently working on:** [ChatZ Chatbot](https://github.com/MalsriManaram/ChatZ-Fontend) & **StayLux** (AI-driven hotel booking platform)
+- 🌱 **Currently learning:** **Flutter**, **Spring Boot**, and **Cloud Computing (AWS)**
+- 🤝 **Open to collaborate on:** Open-source AI projects, MERN stack web apps, and Flutter mobile apps
+- 💬 **Ask me about:** React, TypeScript, Node.js, Express, MongoDB, and AI integrations
+- 📫 **Reach me at:** [malsrimanaram7878@gmail.com](mailto:malsrimanaram7878@gmail.com)
+- ⚡ **Fun fact:** *"I debug 90% of the time and code the other 10%… and I still think I'm funny."* 😆
+
+```ts
+const malsri = {
+  role: "Full-Stack Developer",
+  coreStack: ["MongoDB", "Express", "React", "Node.js", "TypeScript"],
+  exploring: ["AI Integrations", "Flutter", "Spring Boot", "AWS"],
+  motto: "Solve problems, ship clean code, debug with a smile."
+};
+```
+
+---
+
+## 🚀 Featured Projects
+
 <table>
   <tr>
-    <td valign="top" width="60%">
-      
-- 🔭 I’m currently working on [ChatZ Chatbot](https://github.com/MalsriManaram/ChatZ-Fontend)
-
-- 🌱 I’m currently learning **Flutter, Spring Boot, and Cloud Computing (AWS)**
-
-- 👯 I’m looking to collaborate on **Open-source AI projects, MERN stack apps, and Flutter-based mobile projects**
-
-- 💬 Ask me about **React, Node.js, MongoDB, MERN stack development, and AI integrations**
-
-- 📫 How to reach me **malsrimanaram7878@gmail.com**
-
-- ⚡ Fun fact **"I debug 90% of the time, and code the other 10%… but I still think I’m funny 😆**
+    <td width="50%" valign="top">
+      <h3>🏨 StayLux — AI Hotel Booking</h3>
+      <p>An AI-powered hotel booking platform built with the MERN stack, TypeScript, and Vite for fast, modern search and reservations.</p>
+      <p>
+        <a href="https://github.com/MalsriManaram/hotel-booking-site-front-end">Frontend Repo</a> ·
+        <a href="https://github.com/MalsriManaram/hotel-booking-site-back-end">Backend Repo</a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      </p>
     </td>
-    <td valign="center" width="40%" align="center">
-    <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Software_Tools.gif?raw=true" alt="Software Tools" width="320"/>
+    <td width="50%" valign="top">
+      <h3>🤖 ChatZ Chatbot</h3>
+      <p>An interactive AI-powered chatbot frontend designed for smooth, real-time conversational experiences.</p>
+      <p>
+        <a href="https://github.com/MalsriManaram/ChatZ-Fontend">View Repository</a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/AI-Powered-0ea5e9?style=flat-square" alt="AI Powered" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 Blog REST API</h3>
+      <p>A structured RESTful backend API for publishing and managing blog posts, built with Node.js and Express.</p>
+      <p>
+        <a href="https://github.com/MalsriManaram/blog-rest-api">View Repository</a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/REST_API-0284c7?style=flat-square" alt="REST API" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ MenuMaster</h3>
+      <p>A desktop restaurant management system for handling menus, orders, and operations efficiently.</p>
+      <p>
+        <a href="https://github.com/MalsriManaram/MenuMaster">View Repository</a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+      </p>
     </td>
   </tr>
 </table>
 
+---
 
-##  Connect with me:
+## 🛠️ Tech Stack
+
+<table>
+  <tr>
+    <td align="center" width="22%"><strong>Frontend</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,redux,tailwind,bootstrap,html,css&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,js,redux,tailwind,bootstrap,html,css&theme=light" />
+        <img src="https://skillicons.dev/icons?i=react,ts,js,redux,tailwind,bootstrap,html,css" alt="Frontend Skills" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Backend & Databases</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,spring,java,php,laravel,cs,mongodb,mysql,firebase&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,spring,java,php,laravel,cs,mongodb,mysql,firebase&theme=light" />
+        <img src="https://skillicons.dev/icons?i=nodejs,express,spring,java,php,laravel,cs,mongodb,mysql,firebase" alt="Backend and Database Skills" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>AI / ML & Data</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow&theme=light" />
+        <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow" alt="AI and ML Skills" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Cloud, DevOps & IoT</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,git,postman,arduino&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,docker,git,postman,arduino&theme=light" />
+        <img src="https://skillicons.dev/icons?i=aws,docker,git,postman,arduino" alt="Cloud, DevOps and IoT Skills" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Mobile & Design</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,figma,xd,ps&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,figma,xd,ps&theme=light" />
+        <img src="https://skillicons.dev/icons?i=flutter,figma,xd,ps" alt="Mobile and Design Skills" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <a href="https://lk.linkedin.com/in/malsri-manaram-871628245" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/LinkedIn.svg" alt="linkedin" height="50" width="60" />
-  </a>
-  
-  <a href="https://www.kaggle.com/malsrimanaram" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="kaggle" height="50" width="60" />
-  </a>
-  
-  <a href="https://fb.com/malsrimanaram" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="fb" height="50" width="60" />
-  </a>
-  
-  <a href="https://www.instagram.com/_malsri_manaram_/" target="blank">
-    <img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Instagram.svg" alt="instagram" height="50" width="60" />
-  </a>
-  
-  <a href="https://medium.com/malsrimanaram" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="medium" height="50" width="60" />
-  </a>
-  
-  <a href="https://www.hackerrank.com/@malsrimanaram781" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="hackerrank" height="50" width="60" />
-  </a>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
 </p>
 
-##  Languages and Tools:
-<p align="center">
- <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Arduino.svg" alt="arduino" height="50" width="60"/>
-  </a>
+---
 
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/AWS-Dark.svg" alt="aws" height="50" width="60"/>
-  </a>
+## 📊 GitHub Analytics
 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Bootstrap.svg" alt="bootstrap" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CS.svg" alt="csharp" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CSS.svg" alt="css3" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Docker.svg" alt="docker" height="50" width="60"/>
-  </a>
-
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/ExpressJS-Dark.svg" alt="express" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Figma-Dark.svg" alt="figma" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/XD.svg" alt="xd" height="50" width="60" />
-  </a>
-
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Firebase-Dark.svg" alt="firebase" height="50" width="60"/>
-  </a>
-
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Flutter-Dark.svg" alt="flutter" height="50" width="60"/>
-  </a>
-
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Git.svg" alt="git" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/HTML.svg" alt="html5" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Java-Dark.svg" alt="java" height="50" width="60"/>
-  </a>
-
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/JavaScript.svg" alt="javascript" height="50" width="60"/>
-  </a>
-
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Laravel-Dark.svg" alt="laravel" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/MongoDB.svg" alt="mongodb" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer">
-    <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/MySQL-Dark.svg" alt="mysql" height="50" width="60"/>
-  </a>
-
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/NodeJS-Dark.svg" alt="nodejs" height="50" width="60"/>
-  </a>
-
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Photoshop.svg" alt="photoshop" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/PHP-Dark.svg" alt="php" height="50" width="60"/>
-  </a>
-
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Postman.svg" alt="postman" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Python-Dark.svg" alt="python" height="50" width="60"/>
-  </a>
-
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/PyTorch-Dark.svg" alt="pytorch" height="50" width="60"/>
-  </a>
-
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/React-Dark.svg" alt="react" height="50" width="60"/>
-  </a>
-
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Redux.svg" alt="redux" height="50" width="60"/>
-  </a>
-
-  <a href="https://spring.io/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Spring-Dark.svg" alt="spring" height="50" width="60"/>
-  </a>
-
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/TailwindCSS-Dark.svg" alt="tailwind" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/TensorFlow-Dark.svg" alt="tensorflow" height="50" width="60"/>
-  </a>
-
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/TypeScript.svg" alt="typescript" height="50" width="60"/>
-  </a>
- </p>
-
-## Snake & Contributins
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MalsriManaram/MalsriManaram/output/snake.svg" alt="Snake animation" />
-</p>
-
-
-
-##  My Analytics
-
+<!-- Self-Hosted Dynamic Dashboard (generated by GitHub Actions — never hits third-party rate limits) -->
 <p align="center">
   <picture>
-    <source srcset="https://github-readme-stats.vercel.app/api?username=malsrimanaram&show_icons=true&theme=radical&hide_border=true&locale=en" media="(prefers-color-scheme: dark)" />
-    <source srcset="https://github-readme-stats.vercel.app/api?username=malsrimanaram&show_icons=true&theme=default&hide_border=true&locale=en" media="(prefers-color-scheme: light)" />
-    <img src="https://github-readme-stats.vercel.app/api?username=malsrimanaram&show_icons=true&hide_border=true&locale=en" height="200" alt="GitHub Stats" />
-  </picture>
-
-  <picture>
-    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malsrimanaram&layout=compact&theme=radical&hide_border=true" media="(prefers-color-scheme: dark)" />
-    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=malsrimanaram&layout=compact&theme=default&hide_border=true" media="(prefers-color-scheme: light)" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malsrimanaram&layout=compact&hide_border=true" height="200" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-card-light.svg" />
+    <img src="./assets/profile-card-dark.svg" alt="Malsri Manaram Live GitHub Dashboard" width="95%" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source srcset="https://github-readme-streak-stats.herokuapp.com/?user=malsrimanaram&theme=radical&hide_border=true" media="(prefers-color-scheme: dark)" />
-    <source srcset="https://github-readme-streak-stats.herokuapp.com/?user=malsrimanaram&theme=default&hide_border=true" media="(prefers-color-scheme: light)" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=malsrimanaram&hide_border=true" height="200" alt="GitHub Streak" />
+    <source srcset="https://streak-stats.demolab.com/?user=MalsriManaram&theme=tokyonight&hide_border=true&background=0d1117" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://streak-stats.demolab.com/?user=MalsriManaram&theme=default&hide_border=true" media="(prefers-color-scheme: light)" />
+    <img src="https://streak-stats.demolab.com/?user=MalsriManaram&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak" />
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source srcset="https://github-readme-activity-graph.vercel.app/graph?username=MalsriManaram&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://github-readme-activity-graph.vercel.app/graph?username=MalsriManaram&theme=github-compact&hide_border=true&area=true" media="(prefers-color-scheme: light)" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MalsriManaram&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="95%" />
+  </picture>
+</p>
 
+---
 
+## ⚡ Recently Active Repositories
+
+<!-- RECENT_REPOS:START -->
+| Repository | Description | Language | Stars | Last Push |
+| :--- | :--- | :---: | :---: | :---: |
+| [**hotel-booking-site-back-end**](https://github.com/MalsriManaram/hotel-booking-site-back-end) | Backend of the AI driven hotel booking site | `TypeScript` | ⭐ 0 | Dec 7, 2026 |
+| [**hotel-booking-site-front-end**](https://github.com/MalsriManaram/hotel-booking-site-front-end) | AI Driven Hotel Booking System Using MEAN Stack : An advanced AI-powered hotel booking… | `JavaScript` | ⭐ 0 | Dec 7, 2026 |
+| [**MenuMaster**](https://github.com/MalsriManaram/MenuMaster) | this is a resturent mangegment system | `C#` | ⭐ 0 | Nov 26, 2026 |
+| [**JOBJET**](https://github.com/MalsriManaram/JOBJET) | _No description provided_ | `PHP` | ⭐ 0 | Nov 26, 2026 |
+| [**React-Project-D-ICT-22-0013**](https://github.com/MalsriManaram/React-Project-D-ICT-22-0013) | Practical Session: Initialize a React Project | `JavaScript` | ⭐ 0 | Oct 13, 2025 |
+<!-- RECENT_REPOS:END -->
+
+---
+
+## 🔥 Recent GitHub Activity
+
+<!-- RECENT_ACTIVITY:START -->
+- 🔨 Pushed to `main` in [**MalsriManaram/hotel-booking-site-back-end**](https://github.com/MalsriManaram/hotel-booking-site-back-end) _(Dec 6, 2026)_
+- 🔨 Pushed to `main` in [**MalsriManaram/hotel-booking-site-front-end**](https://github.com/MalsriManaram/hotel-booking-site-front-end) _(Dec 6, 2026)_
+- 🔨 Pushed **6 updates** to `main` in [**MalsriManaram/hotel-booking-site-front-end**](https://github.com/MalsriManaram/hotel-booking-site-front-end) _(Dec 5, 2026)_
+- 🔨 Pushed to `main` in [**MalsriManaram/MenuMaster**](https://github.com/MalsriManaram/MenuMaster) _(Nov 26, 2026)_
+- 🔨 Pushed to `main` in [**MalsriManaram/JOBJET**](https://github.com/MalsriManaram/JOBJET) _(Nov 26, 2026)_
+<!-- RECENT_ACTIVITY:END -->
+
+---
+
+## ✍️ Latest Medium Articles
+
+<!-- MEDIUM_POSTS:START -->
+_No published Medium articles synced yet — follow my writing on [Medium](https://medium.com/malsrimanaram)!_
+<!-- MEDIUM_POSTS:END -->
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MalsriManaram/MalsriManaram/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MalsriManaram/MalsriManaram/output/snake-light.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/MalsriManaram/MalsriManaram/output/snake.svg" />
+  </picture>
+</p>
+
+---
+
+## 💡 Quote of the Day
+
+<!-- DAILY_QUOTE:START -->
+> *"Programs must be written for people to read, and only incidentally for machines to execute."*  
+> — **Harold Abelson**
+<!-- DAILY_QUOTE:END -->
+
+<p align="center">
+<!-- LAST_UPDATED:START -->
+<sub>⚡ Automatically synced by GitHub Actions on <strong>Dec 7, 2026</strong> (UTC)</sub>
+<!-- LAST_UPDATED:END -->
+</p>
+
+<!-- Footer Banner -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=110&section=footer"
+    alt="Footer Wave"
+    width="100%"
+  />
+</p>

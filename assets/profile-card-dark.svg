@@ -1,0 +1,104 @@
+<svg width="840" height="240" viewBox="0 0 840 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Malsri Manaram Live GitHub Dashboard">
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="0" y="0" width="352" height="10" rx="5" />
+    </clipPath>
+    <style>
+      .title { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .subtitle { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .badge-text { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #7dd3fc; }
+      .metric-label { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; text-transform: uppercase; letter-spacing: 0.4px; }
+      .metric-value { font: 700 22px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #38bdf8; }
+      .section-title { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; }
+      .lang-name { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+      .lang-pct { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8b949e; }
+    </style>
+  </defs>
+
+  <!-- Outer Container -->
+  <rect x="1" y="1" width="838" height="238" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Header -->
+  <circle cx="30" cy="30" r="5" fill="#ff5f56" />
+  <circle cx="48" cy="30" r="5" fill="#ffbd2e" />
+  <circle cx="66" cy="30" r="5" fill="#27c93f" />
+  <text x="86" y="35" class="title">Malsri Manaram · Live GitHub Overview</text>
+  <text x="86" y="54" class="subtitle">@MalsriManaram · Member since 2024 · Self-hosted via GitHub Actions</text>
+
+  <!-- Updated Pill -->
+  <rect x="688" y="18" width="128" height="24" rx="12" fill="#1f2937" />
+  <text x="752" y="34" text-anchor="middle" class="badge-text">SYNC 2026-12-07</text>
+
+  <!-- Left Column: Metric Tiles -->
+  
+  <g transform="translate(24, 76)">
+    <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="14" y="24" class="metric-label">Contributions (1Y)</text>
+    <text x="14" y="49" class="metric-value">44</text>
+  </g>
+  <g transform="translate(226, 76)">
+    <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="14" y="24" class="metric-label">Public Repos</text>
+    <text x="14" y="49" class="metric-value">9</text>
+  </g>
+  <g transform="translate(24, 152)">
+    <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="14" y="24" class="metric-label">Stars / Forks</text>
+    <text x="14" y="49" class="metric-value">0 / 1</text>
+  </g>
+  <g transform="translate(226, 152)">
+    <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="14" y="24" class="metric-label">Followers</text>
+    <text x="14" y="49" class="metric-value">4</text>
+  </g>
+
+  <!-- Right Column: Language Distribution -->
+  <g transform="translate(432, 76)">
+    <rect width="384" height="140" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="16" y="26" class="section-title">Top Languages (by code size)</text>
+    <g transform="translate(16, 38)">
+      <rect x="0" y="0" width="352" height="10" rx="5" fill="#21262d" />
+      <g clip-path="url(#langBarClip)">
+        <rect x="0" y="0" width="159" height="10" fill="#f1e05a" />
+        <rect x="159" y="0" width="79" height="10" fill="#3178c6" />
+        <rect x="238" y="0" width="55" height="10" fill="#7355dd" />
+        <rect x="293" y="0" width="40" height="10" fill="#4F5D95" />
+        <rect x="333" y="0" width="19" height="10" fill="#663399" />
+        <rect x="352" y="0" width="0" height="10" fill="#e34c26" />
+      </g>
+    </g>
+    <g transform="translate(16, 74)">
+      
+      <g transform="translate(0, 0)">
+        <circle cx="5" cy="-4" r="5" fill="#f1e05a" />
+        <text x="16" y="0" class="lang-name">JavaScript</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">45.1%</text>
+      </g>
+      <g transform="translate(182, 0)">
+        <circle cx="5" cy="-4" r="5" fill="#3178c6" />
+        <text x="16" y="0" class="lang-name">TypeScript</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">22.3%</text>
+      </g>
+      <g transform="translate(0, 28)">
+        <circle cx="5" cy="-4" r="5" fill="#7355dd" />
+        <text x="16" y="0" class="lang-name">C#</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">15.5%</text>
+      </g>
+      <g transform="translate(182, 28)">
+        <circle cx="5" cy="-4" r="5" fill="#4F5D95" />
+        <text x="16" y="0" class="lang-name">PHP</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">11.5%</text>
+      </g>
+      <g transform="translate(0, 56)">
+        <circle cx="5" cy="-4" r="5" fill="#663399" />
+        <text x="16" y="0" class="lang-name">CSS</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">5.5%</text>
+      </g>
+      <g transform="translate(182, 56)">
+        <circle cx="5" cy="-4" r="5" fill="#e34c26" />
+        <text x="16" y="0" class="lang-name">HTML</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">0.1%</text>
+      </g>
+    </g>
+  </g>
+</svg>
