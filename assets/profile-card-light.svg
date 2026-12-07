@@ -23,7 +23,7 @@
   <circle cx="48" cy="30" r="5" fill="#ffbd2e" />
   <circle cx="66" cy="30" r="5" fill="#27c93f" />
   <text x="86" y="35" class="title">Malsri Manaram</text>
-  <text x="86" y="54" class="subtitle">Full Stack Developer · @MalsriManaram</text>
+  <text x="86" y="54" class="subtitle">Full Stack Developer · @MalsriManaram · 4 Followers</text>
 
   <!-- Role Pill -->
   <rect x="656" y="18" width="160" height="24" rx="12" fill="#ddf4ff" />
@@ -33,23 +33,23 @@
   
   <g transform="translate(24, 76)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="14" y="24" class="metric-label">Contributions (1Y)</text>
-    <text x="14" y="49" class="metric-value">60</text>
+    <text x="14" y="24" class="metric-label">Total Contributions</text>
+    <text x="14" y="49" class="metric-value">187</text>
   </g>
   <g transform="translate(226, 76)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="14" y="24" class="metric-label">Public Repos</text>
-    <text x="14" y="49" class="metric-value">9</text>
+    <text x="14" y="24" class="metric-label">Last 12 Months</text>
+    <text x="14" y="49" class="metric-value">63</text>
   </g>
   <g transform="translate(24, 152)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="14" y="24" class="metric-label">Stars / Forks</text>
-    <text x="14" y="49" class="metric-value">0 / 1</text>
+    <text x="14" y="24" class="metric-label">Repositories</text>
+    <text x="14" y="49" class="metric-value">9</text>
   </g>
   <g transform="translate(226, 152)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-    <text x="14" y="24" class="metric-label">Followers</text>
-    <text x="14" y="49" class="metric-value">4</text>
+    <text x="14" y="24" class="metric-label">Stars / Forks</text>
+    <text x="14" y="49" class="metric-value">0 / 1</text>
   </g>
 
   <!-- Right Column: Language Distribution -->

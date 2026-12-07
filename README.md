@@ -72,6 +72,7 @@ const malsri = {
 
 ## 🚀 Featured Work
 
+<!-- FEATURED_WORK:START -->
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -136,6 +137,7 @@ const malsri = {
     </td>
   </tr>
 </table>
+<!-- FEATURED_WORK:END -->
 
 ---
 
