@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 /**
- * Dynamic GitHub Overview SVG Generator
+ * Dynamic GitHub Profile Updater
  *
- * Zero-dependency Node.js (20+) script that fetches high-level GitHub stats
- * and generates dark & light SVG overview cards in assets/.
+ * Zero-dependency Node.js (20+) script that:
+ * 1. Fetches live GitHub stats and generates dark & light SVG overview cards in assets/.
+ * 2. Syncs your GitHub Pinned Repositories into the Featured Work section of README.md
+ *    (if no repos are pinned yet, keeps the existing Featured Work cards intact).
  */
 
 import fs from "node:fs";
@@ -15,6 +17,7 @@ const ROLE_LABEL = process.env.PROFILE_ROLE || "Full Stack Developer";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 
 const ROOT_DIR = process.cwd();
+const README_PATH = path.join(ROOT_DIR, "README.md");
 const ASSETS_DIR = path.join(ROOT_DIR, "assets");
 
 const GRAPHQL_QUERY = `
@@ -24,6 +27,29 @@ query($login: String!) {
     login
     createdAt
     followers { totalCount }
+    pinnedItems(first: 6, types: REPOSITORY) {
+      nodes {
+        ... on Repository {
+          name
+          description
+          url
+          homepageUrl
+          stargazerCount
+          forkCount
+          primaryLanguage {
+            name
+            color
+          }
+          repositoryTopics(first: 4) {
+            nodes {
+              topic {
+                name
+              }
+            }
+          }
+        }
+      }
+    }
     repositories(
       privacy: PUBLIC
       isFork: false
@@ -62,6 +88,14 @@ function escapeXml(str) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&apos;");
+}
+
+function escapeBadgeText(str) {
+  return encodeURIComponent(
+    String(str ?? "")
+      .replace(/-/g, "--")
+      .replace(/_/g, "__")
+  );
 }
 
 function truncate(str, maxLen) {
@@ -266,8 +300,88 @@ function buildProfileCardSvg(stats, topLangs, theme) {
 `;
 }
 
+function normalizeUrl(url) {
+  const trimmed = String(url ?? "").trim();
+  if (!trimmed) return "";
+  if (/^https?:\/\//i.test(trimmed)) return trimmed;
+  return `https://${trimmed}`;
+}
+
+function renderPinnedRepoCell(repo, colspan = 1) {
+  const desc = escapeXml(
+    truncate(repo.description || "Explore the source code and documentation on GitHub.", 160)
+  );
+  const liveUrl = normalizeUrl(repo.homepageUrl);
+  const links = [];
+  if (liveUrl) {
+    links.push(`<a href="${escapeXml(liveUrl)}" target="_blank" rel="noreferrer">Live Demo</a>`);
+  }
+  links.push(`<a href="${escapeXml(repo.url)}" target="_blank" rel="noreferrer">Repository</a>`);
+
+  const badges = [];
+  if (repo.primaryLanguage?.name) {
+    const langColor = (repo.primaryLanguage.color || "#0ea5e9").replace(/^#/, "");
+    badges.push(
+      `<img src="https://img.shields.io/badge/${escapeBadgeText(repo.primaryLanguage.name)}-${langColor}?style=flat-square" alt="${escapeXml(repo.primaryLanguage.name)}" />`
+    );
+  }
+
+  const topics = (repo.repositoryTopics?.nodes || [])
+    .map((n) => n?.topic?.name)
+    .filter(Boolean)
+    .slice(0, 3);
+  for (const topic of topics) {
+    badges.push(
+      `<img src="https://img.shields.io/badge/${escapeBadgeText(topic)}-1e293b?style=flat-square" alt="${escapeXml(topic)}" />`
+    );
+  }
+
+  if (repo.stargazerCount > 0) {
+    badges.push(
+      `<img src="https://img.shields.io/badge/%E2%AD%90_${repo.stargazerCount}-0f172a?style=flat-square" alt="Stars" />`
+    );
+  }
+
+  const widthAttr = colspan === 2 ? `colspan="2"` : `width="50%"`;
+  const badgesBlock = badges.length
+    ? `\n      <p>\n        ${badges.join("\n        ")}\n      </p>`
+    : "";
+
+  return `    <td ${widthAttr} valign="top">
+      <h3><a href="${escapeXml(repo.url)}" target="_blank" rel="noreferrer">${escapeXml(repo.name)}</a></h3>
+      <p>${desc}</p>
+      <p>
+        ${links.join(" ·\n        ")}
+      </p>${badgesBlock}
+    </td>`;
+}
+
+function buildFeaturedWorkHtml(pinnedRepos) {
+  const rows = [];
+  for (let i = 0; i < pinnedRepos.length; i += 2) {
+    const first = pinnedRepos[i];
+    const second = pinnedRepos[i + 1];
+    if (second) {
+      rows.push(`  <tr>\n${renderPinnedRepoCell(first)}\n${renderPinnedRepoCell(second)}\n  </tr>`);
+    } else {
+      rows.push(`  <tr>\n${renderPinnedRepoCell(first, 2)}\n  </tr>`);
+    }
+  }
+  return `<table>\n${rows.join("\n")}\n</table>`;
+}
+
+function replaceSection(content, markerName, replacement) {
+  const startTag = `<!-- ${markerName}:START -->`;
+  const endTag = `<!-- ${markerName}:END -->`;
+  const regex = new RegExp(`${startTag}[\\s\\S]*?${endTag}`, "m");
+  if (!regex.test(content)) {
+    throw new Error(`Missing marker ${startTag} ... ${endTag} in README.md`);
+  }
+  return content.replace(regex, `${startTag}\n${replacement}\n${endTag}`);
+}
+
 async function main() {
-  console.log(`Fetching GitHub overview for ${USERNAME}...`);
+  console.log(`Fetching GitHub overview & pinned repositories for ${USERNAME}...`);
   const data = await githubGraphQL(GRAPHQL_QUERY, { login: USERNAME });
   const user = data.user;
   if (!user) {
@@ -301,6 +415,16 @@ async function main() {
     "utf8"
   );
   console.log("Generated assets/profile-card-dark.svg and assets/profile-card-light.svg");
+
+  const pinnedRepos = (user.pinnedItems?.nodes || []).filter((n) => n && n.name);
+  if (pinnedRepos.length > 0) {
+    const readme = fs.readFileSync(README_PATH, "utf8");
+    const updated = replaceSection(readme, "FEATURED_WORK", buildFeaturedWorkHtml(pinnedRepos));
+    fs.writeFileSync(README_PATH, updated, "utf8");
+    console.log(`Synced ${pinnedRepos.length} pinned repository card(s) into README.md.`);
+  } else {
+    console.log("No pinned repositories found — keeping existing Featured Work cards.");
+  }
 }
 
 main().catch((err) => {
