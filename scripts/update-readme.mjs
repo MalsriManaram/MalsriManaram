@@ -3,9 +3,12 @@
  * Dynamic GitHub Profile Updater
  *
  * Zero-dependency Node.js (20+) script that:
- * 1. Fetches live GitHub stats and generates dark & light SVG overview cards in assets/.
- * 2. Syncs your GitHub Pinned Repositories into the Featured Work section of README.md
- *    (if no repos are pinned yet, keeps the existing Featured Work cards intact).
+ * 1. Fetches live all-time & 1-year GitHub contributions, repository stats, and top languages
+ *    across all owned repositories (public + private when PROFILE_TOKEN is configured — without
+ *    ever exposing private repository names).
+ * 2. Generates dark & light SVG overview cards in assets/.
+ * 3. Syncs your public GitHub Pinned Repositories into the Featured Work section of README.md
+ *    (if no public repos are pinned yet, keeps the existing Featured Work cards intact).
  */
 
 import fs from "node:fs";
@@ -20,8 +23,8 @@ const ROOT_DIR = process.cwd();
 const README_PATH = path.join(ROOT_DIR, "README.md");
 const ASSETS_DIR = path.join(ROOT_DIR, "assets");
 
-const GRAPHQL_QUERY = `
-query($login: String!) {
+const PROFILE_QUERY = `
+query($login: String!, $cursor: String) {
   user(login: $login) {
     name
     login
@@ -31,6 +34,7 @@ query($login: String!) {
       nodes {
         ... on Repository {
           name
+          isPrivate
           description
           url
           homepageUrl
@@ -51,14 +55,20 @@ query($login: String!) {
       }
     }
     repositories(
-      privacy: PUBLIC
+      ownerAffiliations: [OWNER]
       isFork: false
       first: 100
+      after: $cursor
       orderBy: { field: PUSHED_AT, direction: DESC }
     ) {
       totalCount
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
       nodes {
         name
+        isPrivate
         stargazerCount
         forkCount
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
@@ -104,6 +114,10 @@ function truncate(str, maxLen) {
   return `${clean.slice(0, maxLen - 1).trimEnd()}…`;
 }
 
+function formatNumber(num) {
+  return Number(num || 0).toLocaleString("en-US");
+}
+
 async function githubGraphQL(query, variables) {
   if (TOKEN) {
     const res = await fetch("https://api.github.com/graphql", {
@@ -128,7 +142,9 @@ async function githubGraphQL(query, variables) {
   // Local fallback using authenticated gh CLI
   const args = ["api", "graphql", "-f", `query=${query}`];
   for (const [key, value] of Object.entries(variables)) {
-    args.push("-F", `${key}=${value}`);
+    if (value !== null && value !== undefined) {
+      args.push("-F", `${key}=${value}`);
+    }
   }
   const stdout = execFileSync("gh", args, { encoding: "utf8" });
   const json = JSON.parse(stdout);
@@ -136,6 +152,63 @@ async function githubGraphQL(query, variables) {
     throw new Error(`GitHub GraphQL error: ${json.errors.map((e) => e.message).join("; ")}`);
   }
   return json.data;
+}
+
+async function fetchAllTimeContributions(login, createdAtIso) {
+  const startYear = new Date(createdAtIso).getUTCFullYear();
+  const currentYear = new Date().getUTCFullYear();
+  const fragments = [];
+
+  for (let year = startYear; year <= currentYear; year += 1) {
+    const from = `${year}-01-01T00:00:00Z`;
+    const to = `${year}-12-31T23:59:59Z`;
+    fragments.push(
+      `y${year}: contributionsCollection(from: "${from}", to: "${to}") { contributionCalendar { totalContributions } }`
+    );
+  }
+
+  const query = `query($login: String!) { user(login: $login) { ${fragments.join(" ")} } }`;
+  const data = await githubGraphQL(query, { login });
+  const userObj = data.user || {};
+
+  let total = 0;
+  for (let year = startYear; year <= currentYear; year += 1) {
+    total += userObj[`y${year}`]?.contributionCalendar?.totalContributions || 0;
+  }
+  return total;
+}
+
+async function fetchFullProfileData(login) {
+  let cursor = null;
+  let userMeta = null;
+  const allRepos = [];
+
+  while (true) {
+    const data = await githubGraphQL(PROFILE_QUERY, { login, cursor });
+    const user = data.user;
+    if (!user) {
+      throw new Error(`GitHub user '${login}' not found.`);
+    }
+    if (!userMeta) {
+      userMeta = user;
+    }
+
+    const repoConn = user.repositories;
+    allRepos.push(...(repoConn?.nodes || []));
+
+    if (!repoConn?.pageInfo?.hasNextPage || !repoConn?.pageInfo?.endCursor) {
+      break;
+    }
+    cursor = repoConn.pageInfo.endCursor;
+  }
+
+  const allTimeContributions = await fetchAllTimeContributions(login, userMeta.createdAt);
+
+  return {
+    user: userMeta,
+    repos: allRepos,
+    allTimeContributions,
+  };
 }
 
 function computeTopLanguages(repos) {
@@ -227,10 +300,10 @@ function buildProfileCardSvg(stats, topLangs, theme) {
     .join("");
 
   const metrics = [
-    { label: "Contributions (1Y)", value: String(stats.contributions) },
-    { label: "Public Repos", value: String(stats.publicRepos) },
-    { label: "Stars / Forks", value: `${stats.stars} / ${stats.forks}` },
-    { label: "Followers", value: String(stats.followers) },
+    { label: "Total Contributions", value: formatNumber(stats.allTimeContributions) },
+    { label: "Last 12 Months", value: formatNumber(stats.contributions1Y) },
+    { label: "Repositories", value: formatNumber(stats.totalRepos) },
+    { label: "Stars / Forks", value: `${formatNumber(stats.stars)} / ${formatNumber(stats.forks)}` },
   ];
 
   const metricBoxes = metrics
@@ -247,6 +320,8 @@ function buildProfileCardSvg(stats, topLangs, theme) {
   </g>`;
     })
     .join("");
+
+  const followerLabel = stats.followers === 1 ? "1 Follower" : `${formatNumber(stats.followers)} Followers`;
 
   return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escapeXml(stats.name)} GitHub Overview">
   <defs>
@@ -273,7 +348,7 @@ function buildProfileCardSvg(stats, topLangs, theme) {
   <circle cx="48" cy="30" r="5" fill="#ffbd2e" />
   <circle cx="66" cy="30" r="5" fill="#27c93f" />
   <text x="86" y="35" class="title">${escapeXml(stats.name)}</text>
-  <text x="86" y="54" class="subtitle">${escapeXml(ROLE_LABEL)} · @${escapeXml(stats.login)}</text>
+  <text x="86" y="54" class="subtitle">${escapeXml(ROLE_LABEL)} · @${escapeXml(stats.login)} · ${escapeXml(followerLabel)}</text>
 
   <!-- Role Pill -->
   <rect x="656" y="18" width="160" height="24" rx="12" fill="${palette.badgeBg}" />
@@ -382,13 +457,8 @@ function replaceSection(content, markerName, replacement) {
 
 async function main() {
   console.log(`Fetching GitHub overview & pinned repositories for ${USERNAME}...`);
-  const data = await githubGraphQL(GRAPHQL_QUERY, { login: USERNAME });
-  const user = data.user;
-  if (!user) {
-    throw new Error(`GitHub user '${USERNAME}' not found.`);
-  }
+  const { user, repos, allTimeContributions } = await fetchFullProfileData(USERNAME);
 
-  const repos = user.repositories?.nodes || [];
   const totalStars = repos.reduce((sum, r) => sum + (r.stargazerCount || 0), 0);
   const totalForks = repos.reduce((sum, r) => sum + (r.forkCount || 0), 0);
   const topLangs = computeTopLanguages(repos);
@@ -396,11 +466,12 @@ async function main() {
   const stats = {
     name: user.name || user.login,
     login: user.login,
-    publicRepos: user.repositories?.totalCount ?? repos.length,
+    totalRepos: user.repositories?.totalCount ?? repos.length,
     stars: totalStars,
     forks: totalForks,
     followers: user.followers?.totalCount ?? 0,
-    contributions: user.contributionsCollection?.contributionCalendar?.totalContributions ?? 0,
+    contributions1Y: user.contributionsCollection?.contributionCalendar?.totalContributions ?? 0,
+    allTimeContributions,
   };
 
   fs.mkdirSync(ASSETS_DIR, { recursive: true });
@@ -414,16 +485,19 @@ async function main() {
     buildProfileCardSvg(stats, topLangs, "light"),
     "utf8"
   );
-  console.log("Generated assets/profile-card-dark.svg and assets/profile-card-light.svg");
+  console.log(
+    `Generated SVG cards (${stats.allTimeContributions} all-time contributions, ${stats.contributions1Y} last 12m, ${stats.totalRepos} repos).`
+  );
 
-  const pinnedRepos = (user.pinnedItems?.nodes || []).filter((n) => n && n.name);
+  // Only expose public pinned repositories in the public README
+  const pinnedRepos = (user.pinnedItems?.nodes || []).filter((n) => n && n.name && !n.isPrivate);
   if (pinnedRepos.length > 0) {
     const readme = fs.readFileSync(README_PATH, "utf8");
     const updated = replaceSection(readme, "FEATURED_WORK", buildFeaturedWorkHtml(pinnedRepos));
     fs.writeFileSync(README_PATH, updated, "utf8");
     console.log(`Synced ${pinnedRepos.length} pinned repository card(s) into README.md.`);
   } else {
-    console.log("No pinned repositories found — keeping existing Featured Work cards.");
+    console.log("No public pinned repositories found — keeping existing Featured Work cards.");
   }
 }
 
