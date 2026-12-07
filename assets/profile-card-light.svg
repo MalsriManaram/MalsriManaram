@@ -34,17 +34,17 @@
   <g transform="translate(24, 76)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Total Contributions</text>
-    <text x="14" y="49" class="metric-value">187</text>
+    <text x="14" y="49" class="metric-value">1,275</text>
   </g>
   <g transform="translate(226, 76)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Last 12 Months</text>
-    <text x="14" y="49" class="metric-value">63</text>
+    <text x="14" y="49" class="metric-value">723</text>
   </g>
   <g transform="translate(24, 152)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Repositories</text>
-    <text x="14" y="49" class="metric-value">9</text>
+    <text x="14" y="49" class="metric-value">40</text>
   </g>
   <g transform="translate(226, 152)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
