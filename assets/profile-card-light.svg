@@ -34,12 +34,12 @@
   <g transform="translate(24, 76)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Total Contributions</text>
-    <text x="14" y="49" class="metric-value">1,277</text>
+    <text x="14" y="49" class="metric-value">1,291</text>
   </g>
   <g transform="translate(226, 76)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Last 12 Months</text>
-    <text x="14" y="49" class="metric-value">725</text>
+    <text x="14" y="49" class="metric-value">739</text>
   </g>
   <g transform="translate(24, 152)">
     <rect width="188" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
@@ -59,12 +59,12 @@
     <g transform="translate(16, 38)">
       <rect x="0" y="0" width="352" height="10" rx="5" fill="#eaeef2" />
       <g clip-path="url(#langBarClip)">
-        <rect x="0" y="0" width="169" height="10" fill="#f1e05a" />
-        <rect x="169" y="0" width="83" height="10" fill="#3178c6" />
-        <rect x="252" y="0" width="48" height="10" fill="#7355dd" />
-        <rect x="300" y="0" width="35" height="10" fill="#4F5D95" />
-        <rect x="335" y="0" width="17" height="10" fill="#663399" />
-        <rect x="352" y="0" width="0" height="10" fill="#e34c26" />
+        <rect x="0" y="0" width="192" height="10" fill="#f1e05a" />
+        <rect x="192" y="0" width="81" height="10" fill="#3178c6" />
+        <rect x="273" y="0" width="37" height="10" fill="#7355dd" />
+        <rect x="310" y="0" width="28" height="10" fill="#4F5D95" />
+        <rect x="338" y="0" width="13" height="10" fill="#663399" />
+        <rect x="351" y="0" width="1" height="10" fill="#e34c26" />
       </g>
     </g>
     <g transform="translate(16, 74)">
@@ -72,27 +72,27 @@
       <g transform="translate(0, 0)">
         <circle cx="5" cy="-4" r="5" fill="#f1e05a" />
         <text x="16" y="0" class="lang-name">JavaScript</text>
-        <text x="168" y="0" text-anchor="end" class="lang-pct">47.9%</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">54.6%</text>
       </g>
       <g transform="translate(182, 0)">
         <circle cx="5" cy="-4" r="5" fill="#3178c6" />
         <text x="16" y="0" class="lang-name">TypeScript</text>
-        <text x="168" y="0" text-anchor="end" class="lang-pct">23.5%</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">22.9%</text>
       </g>
       <g transform="translate(0, 28)">
         <circle cx="5" cy="-4" r="5" fill="#7355dd" />
         <text x="16" y="0" class="lang-name">C#</text>
-        <text x="168" y="0" text-anchor="end" class="lang-pct">13.6%</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">10.6%</text>
       </g>
       <g transform="translate(182, 28)">
         <circle cx="5" cy="-4" r="5" fill="#4F5D95" />
         <text x="16" y="0" class="lang-name">PHP</text>
-        <text x="168" y="0" text-anchor="end" class="lang-pct">10.1%</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">7.9%</text>
       </g>
       <g transform="translate(0, 56)">
         <circle cx="5" cy="-4" r="5" fill="#663399" />
         <text x="16" y="0" class="lang-name">CSS</text>
-        <text x="168" y="0" text-anchor="end" class="lang-pct">4.8%</text>
+        <text x="168" y="0" text-anchor="end" class="lang-pct">3.8%</text>
       </g>
       <g transform="translate(182, 56)">
         <circle cx="5" cy="-4" r="5" fill="#e34c26" />
