@@ -34,12 +34,12 @@
   <g transform="translate(24, 76)">
     <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Total Contributions</text>
-    <text x="14" y="49" class="metric-value">1,291</text>
+    <text x="14" y="49" class="metric-value">1,305</text>
   </g>
   <g transform="translate(226, 76)">
     <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
     <text x="14" y="24" class="metric-label">Last 12 Months</text>
-    <text x="14" y="49" class="metric-value">739</text>
+    <text x="14" y="49" class="metric-value">753</text>
   </g>
   <g transform="translate(24, 152)">
     <rect width="188" height="64" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
